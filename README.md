@@ -32,8 +32,8 @@ ServSure is an enterprise-grade post-sales service lifecycle platform that conne
 ### Backend Setup
 1. Clone the repository and navigate to the backend:
    ```bash
-   git clone https://github.com/SID0428/servora.git
-   cd servora/backend
+   git clone https://github.com/Shreyansh1508/servsure-project.git
+   cd servsure-project/backend
    ```
 2. Create and activate a Python virtual environment:
    ```bash
@@ -66,13 +66,13 @@ ServSure is an enterprise-grade post-sales service lifecycle platform that conne
 ### Frontend Setup
 In a separate terminal, serve the `frontend/` directory using any static web server:
 ```bash
-cd servora/frontend
+cd servsure-project/frontend
 python3 -m http.server 3000
 ```
 Open `http://localhost:3000` in your browser.
 
-### Verified Seed Accounts
-All pre-seeded test accounts use the password `password123`:
+### Verified Seed Accounts (Development Only)
+All pre-seeded local development/test accounts use the default password `password123`:
 | Role | Email | Login Portal |
 |---|---|---|
 | **Platform Admin** | `admin@servsure.com` | `/admin-login.html` |
@@ -161,7 +161,7 @@ Enforced continuously by `validate_user_active_and_hierarchy` on all authenticat
 
 ## 5. Database Schema (22 Relational Models)
 
-Defined in [`backend/app/db/models.py`](file:///Users/siddharth/Desktop/python%20project/backend/app/db/models.py):
+Defined in [`backend/app/db/models.py`](backend/app/db/models.py):
 
 | Model Name | Table Name | Core Fields |
 |---|---|---|
