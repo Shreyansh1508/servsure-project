@@ -1,6 +1,35 @@
+# Python cache & build artifacts
 **/__pycache__/
 *.py[cod]
 *$py.class
-*.db
-.DS_Store
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables (preserve .env.example)
 .env
+.env.*
+!.env.example
+!backend/.env.example
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated uploads & logs
+backend/uploads/
+backend/app/static/uploads/
+uploads/
+*.log
+
+# OS & IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
