@@ -1,5 +1,9 @@
 # ServSure (Unified Service Intelligence Platform - USIP)
 
+## Live Demo
+
+[Visit ServSure](https://servsure.vercel.app/)
+
 ServSure is an enterprise-grade post-sales service lifecycle platform that connects appliance brands (manufacturers), authorized franchise service centers (branches), certified field technicians, and appliance owners (customers) under a unified service intelligence architecture.
 
 ---
